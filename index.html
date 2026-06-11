@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Dashboard Pro</title>
+    
+    <link rel="stylesheet" href="/src/style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container-geral">
+      <aside class="sidebar">
+        <div class="logo">ModoVida<span>.</span></div>
+        <nav>
+          <button class="nav-item active">🏠 Home</button>
+          <button class="nav-item">💰 Financeiro</button>
+          <button class="nav-item">📚 Estudos</button>
+          <button class="nav-item">🏋️ Treinos</button>
+          <div class="nav-item">🌙 Sono</div>
+          <button class="nav-item">Humor</button>
+          <button class="nav-item">Habitos</button>
+          <button class="nav-item">Alimentacao</button>
+        </nav>
+        <div class="sidebar-footer">
+          <button class="nav-item">⚙️ Ajustes</button>
+        </div>
+      </aside>
+
+<main class="main-content">
+  <header>
+    <h1 id="titulo-pagina">Home</h1>
+  </header>
+  
+  <div id="conteudo-dinamico" class="dashboard">
+    </div>
+</main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
